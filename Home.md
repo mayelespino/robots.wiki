@@ -14,3 +14,4 @@
 
 # How I set up the docker images
 
+- https://varhowto.com/install-ros-noetic-docker/#google_vignette
