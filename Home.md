@@ -4,6 +4,7 @@
 # Docker images I use
 - https://hub.docker.com/r/jenniferbuehler/ros-indigo-full-catkin (??? did not work ???)
 - https://hub.docker.com/_/ros/
+- https://hub.docker.com/r/joaquingimenez1/noetic-rosbridge
 
 # Tutorials
 
