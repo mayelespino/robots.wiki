@@ -1,17 +1,14 @@
 # Welcome to the robots wiki!
 
+# How I set up the docker images
 
-# Docker images I use
-- https://hub.docker.com/r/jenniferbuehler/ros-indigo-full-catkin (??? did not work ???)
-- https://hub.docker.com/_/ros/
-- https://hub.docker.com/r/joaquingimenez1/noetic-rosbridge
+The instructions I followed : https://varhowto.com/install-ros-noetic-docker/#google_vignette
+The docker image I used: https://hub.docker.com/r/joaquingimenez1/noetic-rosbridge
 
 # Tutorials
 
 ## On ROS
+
 - https://www.youtube.com/@raymond-andrade
 
 
-# How I set up the docker images
-
-- https://varhowto.com/install-ros-noetic-docker/#google_vignette
