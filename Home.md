@@ -17,5 +17,10 @@ The docker image I used: https://hub.docker.com/r/joaquingimenez1/noetic-rosbrid
 ## Tutorials
 
 - https://www.youtube.com/@raymond-andrade
+- https://www.ros.org
+- https://docs.ros.org/en/rolling/index.html
 
+## Repos
+
+- https://github.com/ros2/ros2
 
