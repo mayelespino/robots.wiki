@@ -18,15 +18,13 @@ The docker image I used: https://hub.docker.com/r/joaquingimenez1/noetic-rosbrid
 ## Tutorials & documentation
 
 - https://www.youtube.com/@raymond-andrade
+- https://youtu.be/0aPbWsyENA8?si=DKJQLYXmqBz7isXL
 - https://www.ros.org
 - https://docs.ros.org/en/rolling/index.html
 
-### Ros tutorial playlist
-- https://youtu.be/ehtUb55Rmmg?si=9MGWroW1a4vNaCiR
-- https://youtu.be/92Zz5nnd41c?si=OoLMMpeyx9qujxmP
-- https://youtu.be/VkOC4UiAz_Y?si=Y7cNMvPti5rMgc-h
 
-### Examples
+
+## Examples
 - https://github.com/ros2/examples
 
 
