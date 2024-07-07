@@ -3,6 +3,7 @@
 # Robot Operating System (ROS)
 
 To get an intro in to what ROS is check these videos: 
+
 - https://youtu.be/LyC9RAYE96M?si=RsCkpFq-SNIzb5Rn
 - https://youtu.be/7TVWlADXwRw?si=TEgZr1Xf-4AiEGVu
 
@@ -14,7 +15,7 @@ The instructions I followed : https://varhowto.com/install-ros-noetic-docker/#go
 
 The docker image I used: https://hub.docker.com/r/joaquingimenez1/noetic-rosbridge
 
-## Tutorials
+## Tutorials & documentation
 
 - https://www.youtube.com/@raymond-andrade
 - https://www.ros.org
