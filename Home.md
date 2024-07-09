@@ -21,6 +21,7 @@ The docker image I used: https://hub.docker.com/r/joaquingimenez1/noetic-rosbrid
 - https://youtu.be/0aPbWsyENA8?si=DKJQLYXmqBz7isXL
 - https://www.ros.org
 - https://docs.ros.org/en/rolling/index.html
+- https://youtu.be/2lIV3dRvHmQ?si=Su9YQEWhcwxnUeaN - Five Things You Need Before Starting With ROS | Getting Ready to Build Robots with ROS #1
 
 
 
