@@ -17,6 +17,11 @@ The docker image I used: https://hub.docker.com/r/joaquingimenez1/noetic-rosbrid
 
 ## Tutorials & documentation
 
+Tutorial I followed to install: http://wiki.ros.org/ROS/Installation
+
+Tutorial I followed to learn: http://wiki.ros.org/ROS/Tutorials
+
+### Other tutorials
 - https://www.youtube.com/@raymond-andrade
 - https://youtu.be/0aPbWsyENA8?si=DKJQLYXmqBz7isXL
 - https://www.ros.org
